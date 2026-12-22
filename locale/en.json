@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Admin console link",
+    "description": "Adds one action row at the sidebar foot, above Settings, that opens the DSH admin console at /admin of the site currently open, in the same tab.",
+    "detail": "docs/DETAIL.md"
+  }
+}
