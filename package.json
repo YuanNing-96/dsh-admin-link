@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Sidebar footer action that opens the DSH admin console at /admin of the current site.",
+  "license": "AGPL-3.0-or-later",
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
@@ -16,6 +17,7 @@
     "cordis.patch.yml",
     "locale/*.json",
     "docs",
+    "LICENSE",
     "icon.svg"
   ],
   "dsh": {

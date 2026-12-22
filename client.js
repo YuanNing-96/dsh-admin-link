@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
 /**
  * Client half: one action row at the sidebar foot, above Settings, that opens
  * the DSH admin console of the site currently open, in the same tab.

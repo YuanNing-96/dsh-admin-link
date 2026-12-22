@@ -60,4 +60,6 @@ docs/preview.png  本文档的入口截图
 
 ## 许可
 
-个人自用插件，未声明许可证；如需复用请先与作者确认。
+以 GNU Affero General Public License v3.0（AGPL-3.0）发布，全文见仓库根目录的 [LICENSE](LICENSE)。
+
+按 AGPL-3.0 的要求：分发或基于它提供网络服务时，须保留本许可与版权说明，并向使用者提供完整源码（包括对应的修改版本）。
